@@ -1,0 +1,69 @@
+{"timestamp":"2026-02-05T09:21:18.345Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-05T09:21:18.349Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-05T09:25:03.022Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-05T09:25:03.024Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-05T09:32:18.497Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-05T09:32:18.505Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-05T10:44:00.674Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-05T10:44:00.677Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-05T12:13:54.937Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-05T12:13:54.940Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-06T10:15:22.173Z","level":"ERROR","message":"Database connection failed","meta":{"error":"password authentication failed for user \"postgres\""}}
+{"timestamp":"2026-02-06T10:17:15.600Z","level":"ERROR","message":"Database connection failed","meta":{"error":"password authentication failed for user \"postgres\""}}
+{"timestamp":"2026-02-06T10:32:16.796Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-06T10:32:16.801Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-06T10:39:21.391Z","level":"INFO","message":"Excel upload received","meta":{"originalName":"sample_file_format.xlsx","size":56551,"path":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374361380-741333462.xlsx"}}
+{"timestamp":"2026-02-06T10:39:21.394Z","level":"INFO","message":"Excel processing started","meta":{"filePath":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374361380-741333462.xlsx"}}
+{"timestamp":"2026-02-06T10:39:21.405Z","level":"INFO","message":"Background processing initiated"}
+{"timestamp":"2026-02-06T10:39:21.503Z","level":"ERROR","message":"Excel processing failed","meta":{"progressId":0,"error":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async processExcel (/home/neosoft/Downloads/bulk-excel-processor/src/services/upload.ts:91:20)"}}
+{"timestamp":"2026-02-06T10:39:21.504Z","level":"ERROR","message":"Background processing failed","meta":{"error":"relation \"upload_progress\" does not exist","file":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374361380-741333462.xlsx"}}
+{"timestamp":"2026-02-06T10:39:43.228Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:40:22.346Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:40:33.742Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:41:31.226Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:41:35.993Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress/1","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:41:53.962Z","level":"ERROR","message":"Request error","meta":{"message":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getProgress (/home/neosoft/Downloads/bulk-excel-processor/src/controllers/upload.controller.ts:68:20)","statusCode":500,"path":"/api/progress","method":"GET","ip":"::1"}}
+{"timestamp":"2026-02-06T10:43:20.125Z","level":"INFO","message":"Excel upload received","meta":{"originalName":"sample_file_format.xlsx","size":56551,"path":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374600123-340306239.xlsx"}}
+{"timestamp":"2026-02-06T10:43:20.125Z","level":"INFO","message":"Excel processing started","meta":{"filePath":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374600123-340306239.xlsx"}}
+{"timestamp":"2026-02-06T10:43:20.127Z","level":"INFO","message":"Background processing initiated"}
+{"timestamp":"2026-02-06T10:43:20.143Z","level":"ERROR","message":"Excel processing failed","meta":{"progressId":0,"error":"relation \"upload_progress\" does not exist","stack":"error: relation \"upload_progress\" does not exist\n    at /home/neosoft/Downloads/bulk-excel-processor/node_modules/pg-pool/index.js:45:11\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async processExcel (/home/neosoft/Downloads/bulk-excel-processor/src/services/upload.ts:91:20)"}}
+{"timestamp":"2026-02-06T10:43:20.144Z","level":"ERROR","message":"Background processing failed","meta":{"error":"relation \"upload_progress\" does not exist","file":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374600123-340306239.xlsx"}}
+{"timestamp":"2026-02-06T10:48:23.934Z","level":"INFO","message":"Excel upload received","meta":{"originalName":"sample_file_format.xlsx","size":56551,"path":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374903926-618214304.xlsx"}}
+{"timestamp":"2026-02-06T10:48:23.935Z","level":"INFO","message":"Excel processing started","meta":{"filePath":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770374903926-618214304.xlsx"}}
+{"timestamp":"2026-02-06T10:48:23.935Z","level":"INFO","message":"Background processing initiated"}
+{"timestamp":"2026-02-06T10:48:23.955Z","level":"INFO","message":"Progress tracking created","meta":{"progressId":"1"}}
+{"timestamp":"2026-02-06T10:48:24.241Z","level":"INFO","message":"Processing batch","meta":{"batchNo":1,"size":2000}}
+{"timestamp":"2026-02-06T10:48:24.382Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":2000}}
+{"timestamp":"2026-02-06T10:48:24.383Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":1,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":2000}}
+{"timestamp":"2026-02-06T10:48:25.415Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":2000}}
+{"timestamp":"2026-02-06T10:48:25.416Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":2,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":2000}}
+{"timestamp":"2026-02-06T10:48:27.443Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":2000}}
+{"timestamp":"2026-02-06T10:48:27.444Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":3,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":2000}}
+{"timestamp":"2026-02-06T10:48:27.444Z","level":"ERROR","message":"Batch failed after all retries","meta":{"attempts":3,"reason":"relation \"users\" does not exist","batchSize":2000}}
+{"timestamp":"2026-02-06T10:48:27.449Z","level":"ERROR","message":"Failed to log error rows","meta":{"error":"relation \"error_rows\" does not exist"}}
+{"timestamp":"2026-02-06T10:48:27.459Z","level":"ERROR","message":"Batch processing failed","meta":{"batchNo":1}}
+{"timestamp":"2026-02-06T10:48:27.481Z","level":"INFO","message":"Processing final batch","meta":{"batchNo":2,"size":11}}
+{"timestamp":"2026-02-06T10:48:27.484Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":11}}
+{"timestamp":"2026-02-06T10:48:27.485Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":1,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":11}}
+{"timestamp":"2026-02-06T10:48:28.487Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":11}}
+{"timestamp":"2026-02-06T10:48:28.488Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":2,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":11}}
+{"timestamp":"2026-02-06T10:48:30.490Z","level":"ERROR","message":"Batch insert failed","meta":{"error":"relation \"users\" does not exist","size":11}}
+{"timestamp":"2026-02-06T10:48:30.490Z","level":"WARN","message":"Batch insert attempt failed","meta":{"attempt":3,"maxRetries":3,"reason":"relation \"users\" does not exist","batchSize":11}}
+{"timestamp":"2026-02-06T10:48:30.491Z","level":"ERROR","message":"Batch failed after all retries","meta":{"attempts":3,"reason":"relation \"users\" does not exist","batchSize":11}}
+{"timestamp":"2026-02-06T10:48:30.493Z","level":"ERROR","message":"Failed to log error rows","meta":{"error":"relation \"error_rows\" does not exist"}}
+{"timestamp":"2026-02-06T10:48:30.494Z","level":"ERROR","message":"Final batch processing failed","meta":{"batchNo":2}}
+{"timestamp":"2026-02-06T10:48:30.505Z","level":"INFO","message":"Excel processing completed","meta":{"progressId":"1","totalRows":2011,"processed":0,"failed":2011,"batches":2}}
+{"timestamp":"2026-02-06T10:50:44.631Z","level":"INFO","message":"Shutdown signal received","meta":{"signal":"SIGINT"}}
+{"timestamp":"2026-02-06T10:50:51.919Z","level":"INFO","message":"Database connection verified"}
+{"timestamp":"2026-02-06T10:50:51.923Z","level":"INFO","message":"Server started","meta":{"port":3000,"env":"development"}}
+{"timestamp":"2026-02-06T10:51:00.426Z","level":"INFO","message":"Excel upload received","meta":{"originalName":"sample_file_format.xlsx","size":56551,"path":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770375060421-836522334.xlsx"}}
+{"timestamp":"2026-02-06T10:51:00.427Z","level":"INFO","message":"Excel processing started","meta":{"filePath":"/home/neosoft/Downloads/bulk-excel-processor/uploads/file-1770375060421-836522334.xlsx"}}
+{"timestamp":"2026-02-06T10:51:00.427Z","level":"INFO","message":"Background processing initiated"}
+{"timestamp":"2026-02-06T10:51:00.445Z","level":"INFO","message":"Progress tracking created","meta":{"progressId":"2"}}
+{"timestamp":"2026-02-06T10:51:00.771Z","level":"INFO","message":"Processing batch","meta":{"batchNo":1,"size":2000}}
+{"timestamp":"2026-02-06T10:51:00.949Z","level":"INFO","message":"Batch inserted successfully","meta":{"size":2000}}
+{"timestamp":"2026-02-06T10:51:00.952Z","level":"INFO","message":"Batch completed successfully","meta":{"batchNo":1}}
+{"timestamp":"2026-02-06T10:51:00.976Z","level":"INFO","message":"Processing final batch","meta":{"batchNo":2,"size":11}}
+{"timestamp":"2026-02-06T10:51:00.981Z","level":"INFO","message":"Batch inserted successfully","meta":{"size":11}}
+{"timestamp":"2026-02-06T10:51:00.983Z","level":"INFO","message":"Final batch completed successfully","meta":{"batchNo":2}}
+{"timestamp":"2026-02-06T10:51:00.989Z","level":"INFO","message":"Excel processing completed","meta":{"progressId":"2","totalRows":2011,"processed":2011,"failed":0,"batches":2}}
